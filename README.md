@@ -1,2 +1,3 @@
-# codes-demo
-this is my first repository
+# Coder-demo
+This is my first repository
+Author - shree sharma
