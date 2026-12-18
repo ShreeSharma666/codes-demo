@@ -2,5 +2,5 @@
 
 This is my first repository
 <br>
-Author - shree (sharmaji)
+Author - shree (sharmajii)
 
