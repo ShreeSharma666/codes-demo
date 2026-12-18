@@ -1,4 +1,6 @@
 # Coder-demo
+
 This is my first repository
 <br>
-Author - shree sharma
+Author - shree (sharmaji)
+
